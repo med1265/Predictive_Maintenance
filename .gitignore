@@ -1,0 +1,18 @@
+# Environnement Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Configuration locale
+.env
+
+# VS Code
+.vscode/
+
+# Fichiers temporaires
+*.log
+.DS_Store
